@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Digital Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="sticky-header-container">
+        <div class="header-brand">
+            <img src="logo_bl.png?text=Light+Logo" alt="Restaurant Logo" class="brand-logo" id="brand-logo">
+            <h1 class="brand-name">Wubete Hotel</h1>
+        </div>
+        <header class="top-section">
+            <div class="search-bar-container">
+                <input type="text" id="search-input" placeholder="Search your food" class="search-input">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <button id="theme-toggle" class="theme-toggle-button">
+                <i class="fas fa-sun"></i>
+            </button>
+        </header>
+
+        <nav class="categories-list">
+            <a href="#" class="category-item active" data-category="all">
+                <i class="fas fa-burger"></i>
+                <span>All</span>
+            </a>
+            <a href="#" class="category-item" data-category="traditional">
+                <i class="fas fa-burger"></i>
+                <span>Traditional Traditional</span>
+            </a>
+            <a href="#" class="category-item" data-category="pizza">
+                <i class="fas fa-pizza-slice"></i>
+                <span>Pizza</span>
+            </a>
+            <a href="#" class="category-item" data-category="pasta">
+                <i class="fas fa-spaghetti-monster-flying"></i>
+                <span>Pasta</span>
+            </a>
+            <a href="#" class="category-item" data-category="salads">
+                <i class="fas fa-leaf"></i>
+                <span>Salads</span>
+            </a>
+            <a href="#" class="category-item" data-category="desserts">
+                <i class="fas fa-ice-cream"></i>
+                <span>Desserts</span>
+            </a>
+        </nav>
+    </div>
+
+    <div class="app-layout">
+        <main class="main-content">
+            <section class="popular-section">
+                <div class="dish-grid">
+                    <div class="dish-card" data-category="traditional">
+                        <div class="card-text-content">
+                            <h3>BEEF FILLET TIBS</h3>
+                            <p class="description">Combination of: Beef Fillet, Onion, Chili, Tomato, Garlic, Rosemary & Cottage Butter *Served with injera.</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>50 Calories</span>
+                            </div>
+                            <span class="price">ETB 799.99</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Frutti+Pizza" alt="Frutti Pizza">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="traditional">
+                        <div class="card-text-content">
+                            <h3>Cheken Pizza</h3>
+                            <p class="description">Hot fresh pizza</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>50 Calories</span>
+                            </div>
+                            <span class="price">ETB 800.99</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Cheken+Pizza" alt="Cheken Pizza">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="traditional">
+                        <div class="card-text-content">
+                            <h3>BEEF FILLET TIBS</h3>
+                            <p class="description">Combination of: Beef Fillet, Onion, Chili, Tomato, Garlic, Rosemary & Cottage Butter *Served with injera.</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>50 Calories</span>
+                            </div>
+                            <span class="price">ETB 799.99</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Frutti+Pizza" alt="Frutti Pizza">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="traditional">
+                        <div class="card-text-content">
+                            <h3>Veggie Pizza</h3>
+                            <p class="description">Fresh garden delight</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>60 Calories</span>
+                            </div>
+                            <span class="price">ETB 1050.50</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Veggie+Pizza" alt="Veggie Pizza">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="pasta">
+                        <div class="card-text-content">
+                            <h3>Aglio Olio</h3>
+                            <p class="description">Garlic and olive oil pasta</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>450 Calories</span>
+                            </div>
+                            <span class="price">ETB 1100</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Aglio+Olio" alt="Aglio Olio">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="traditional">
+                        <div class="card-text-content">
+                            <h3>BEEF FILLET TIBS</h3>
+                            <p class="description">Combination of: Beef Fillet, Onion, Chili, Tomato, Garlic, Rosemary & Cottage Butter *Served with injera.</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>50 Calories</span>
+                            </div>
+                            <span class="price">ETB 799.99</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Frutti+Pizza" alt="Frutti Pizza">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="salads">
+                        <div class="card-text-content">
+                            <h3>Garden Salad</h3>
+                            <p class="description">Healthy mix of greens</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>120 Calories</span>
+                            </div>
+                            <span class="price">ETB 750.00</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Garden+Salad" alt="Garden Salad">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="desserts">
+                        <div class="card-text-content">
+                            <h3>Chocolate Lava</h3>
+                            <p class="description">Warm chocolate cake</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>350 Calories</span>
+                            </div>
+                            <span class="price">ETB 6.00</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Chocolate+Lava" alt="Chocolate Lava">
+                        </div>
+                    </div>
+                    <div class="dish-card" data-category="pizza">
+                        <div class="card-text-content">
+                            <h3>Special Pizza</h3>
+                            <p class="description">Wubete special pizza</p>
+                            <div class="calories-info">
+                                <i class="fas fa-fire hot-icon"></i> <span>350 Calories</span>
+                            </div>
+                            <span class="price">ETB 6.00</span>
+                        </div>
+                        <div class="card-image-wrapper">
+                            <img src="food.jpg?text=Chocolate+Lava" alt="Chocolate Lava">
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+    <div id="dishModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close-button">&times;</span>
+        <img id="modalImage" src="" alt="Dish image" class="modal-image">
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <p id="modalDescription" class="modal-description"></p>
+        <div id="modalPrice" class="card-text-content price"></div>
+      </div>
+    </div>
+
+</body>
+</html>
